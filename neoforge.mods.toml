@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="pvpcycle"
+version="1.2.0"
+displayName="PvP Cycle"
+description="Alterna entre paz y PvP con animación, y añade un admin panel (tecla L)."
+
+[[dependencies.pvpcycle]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.pvpcycle]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"
